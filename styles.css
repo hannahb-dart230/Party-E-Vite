@@ -1,0 +1,71 @@
+@font-face {
+    font-family: "limelight";
+    src: url("Limelight-Regular.ttf")
+}
+@font-face {
+    font-family: "quicksand";
+    src: url ("Quicksand-VariableFont_wght.ttf")
+}
+.title {
+    color: #000000;
+}
+
+h1{
+    font-family: "limelight", sans-serif;
+}
+
+p{
+    font-family: "limelight", playfair display;
+    color:#000000;
+    text-align: center;
+}
+
+
+.spanExample {
+    color: #fa9bac;
+}
+
+.container1 {
+    background-color: #80b5f5;
+    width: 100px;
+    height: 50px;
+    overflow: auto;
+    border: 5px dotted #000000;
+    /*padding-top: 30px;
+    padding-left: 50px; These 2 lines are the same as the bottom*/
+    padding: 25px 45px;
+    margin: 15px auto;
+    text-align: center;
+    font-family: "limelight", playfair display;
+}
+
+.container2 {
+    background-color: #fa9bac;
+    width: 375px;
+    height: 180px;
+    position: absolute;
+    border: 2px solid #000000;
+    top: 900px;
+    left: 650px;
+    /*padding: 10px 20px;*/
+    margin: 15px auto;
+    text-align: center;
+}
+
+.container3 {
+    background-color: #fa9bac;
+    width: 375px;
+    height: 160px;
+    position:absolute;
+    margin: 15px auto;
+    border: 2px solid #000000;
+    top: 911px;
+    left: 1050px;
+    text-align: center;
+}
+
+#mysketch {
+    width: 400px;
+    height: 400px;
+    margin: auto;
+}
